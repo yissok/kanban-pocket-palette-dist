@@ -1,29 +1,29 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1",
+  "assets": "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1",
   "app": "kanban-pocket-palette",
-  "global": "__sveltekit_179nsrc",
-  "start": "_app/immutable/entry/start.5ffUxdIV.js",
-  "appEntry": "_app/immutable/entry/app.ChagyY4c.js",
+  "global": "__sveltekit_yxdjnj",
+  "start": "_app/immutable/entry/start.DIrkPtip.js",
+  "appEntry": "_app/immutable/entry/app.BZxc5I0o.js",
   "styles": [
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/assets/0.BoDX2DsK.css"
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/assets/0.BoDX2DsK.css"
   ],
   "scripts": [],
   "preloads": [
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/entry/start.5ffUxdIV.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/Bk2vELBz.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/D9CpZvSl.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/BO1VAp9Z.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/-UyI9lYi.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/entry/app.ChagyY4c.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/FY9a_wTl.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/CGLmYO5U.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/nodes/0.Df7Jz2K_.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/BmsOApeJ.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/CE7XEWeA.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/D825EKf4.js",
-    "https://yissok.github.io/kanban-pocket-palette-dist/releases/bdf9ea0505c1d92ed90354a394a7858f1dd8a5d8-52985726697-1/_app/immutable/chunks/BWnpRvBz.js"
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/entry/start.DIrkPtip.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/Bk2vELBz.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/daWTCB0D.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BO1VAp9Z.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/entry/app.BZxc5I0o.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/FY9a_wTl.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CGLmYO5U.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/nodes/0.CMR3EoDW.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BmsOApeJ.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CE7XEWeA.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CBobFUEY.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BWnpRvBz.js"
   ],
   "social": {
     "title": "Kanban Pocket Palette",

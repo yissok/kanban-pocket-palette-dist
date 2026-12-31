@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1",
+  "app": "kanban-pocket-palette",
+  "global": "__sveltekit_yxdjnj",
+  "start": "_app/immutable/entry/start.DIrkPtip.js",
+  "appEntry": "_app/immutable/entry/app.BZxc5I0o.js",
+  "styles": [
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/assets/0.BoDX2DsK.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/entry/start.DIrkPtip.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/Bk2vELBz.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/daWTCB0D.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BO1VAp9Z.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/entry/app.BZxc5I0o.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/FY9a_wTl.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CGLmYO5U.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/nodes/0.CMR3EoDW.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BmsOApeJ.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CE7XEWeA.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/CBobFUEY.js",
+    "https://yissok.github.io/kanban-pocket-palette-dist/releases/31b0eb9ae08de469986e2feeaa8d27e275e11da3-53003950020-1/_app/immutable/chunks/BWnpRvBz.js"
+  ],
+  "social": {
+    "title": "Kanban Pocket Palette",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
